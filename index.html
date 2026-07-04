@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vijay Ramarathinam — Data Engineer</title>
+  <meta name="description" content="Vijay Ramarathinam is a Data Engineer in Dallas, TX with 5+ years building data pipelines, ETL workflows, and API integrations. AWS Certified Data Engineer – Associate. Strong in Python, SQL, and production databases.">
+  <meta name="author" content="Vijay Ramarathinam">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sovinirs.me/">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sovinirs.me/">
+  <meta property="og:title" content="Vijay Ramarathinam — Data Engineer">
+  <meta property="og:description" content="Data Engineer in Dallas, TX. Data pipelines, ETL, and API integrations. AWS Certified Data Engineer – Associate. Python · SQL · AWS.">
+  <meta property="og:image" content="https://sovinirs.me/og-image.png">
+  <meta property="og:image:alt" content="Vijay Ramarathinam — Data Engineer">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vijay Ramarathinam — Data Engineer">
+  <meta name="twitter:description" content="Data Engineer in Dallas, TX. Data pipelines, ETL, and API integrations. AWS Certified Data Engineer – Associate.">
+  <meta name="twitter:image" content="https://sovinirs.me/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>▹</text></svg>">
+
+  <!-- Structured data: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vijay Ramarathinam",
+    "jobTitle": "Data Engineer",
+    "url": "https://sovinirs.me/",
+    "email": "mailto:vijay.srinivasan1998@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.linkedin.com/in/sovinirs/",
+      "https://github.com/sovinirs/"
+    ],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Arizona State University" },
+      { "@type": "CollegeOrUniversity", "name": "Anna University" }
+    ],
+    "knowsAbout": ["Data Engineering", "ETL", "Data Pipelines", "Python", "SQL", "AWS", "PostgreSQL", "API Integration", "Data Modeling", "Batch Processing"],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AWS Certified Data Engineer – Associate (DEA-C01)"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#ffffff; --surface:#f6f7f8; --ink:#16181d; --muted:#565c68;
+      --line:#e4e6ea; --accent:#0f6b4f; --maxw:720px;
+      --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+      --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{ --bg:#0f1115; --surface:#171a20; --ink:#e8eaed; --muted:#9aa1ad; --line:#262a32; --accent:#4ecb9b; }
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      margin:0; background:var(--bg); color:var(--ink);
+      font-family:var(--sans); font-size:17px; line-height:1.6;
+      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    }
+    .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;border-radius:0 0 6px 0;z-index:10}
+    .skip:focus{left:0}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(2.5rem,6vw,4.5rem) clamp(1.25rem,5vw,1.75rem) 3.5rem}
+    a{color:var(--accent);text-underline-offset:2px}
+    a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+    /* Header */
+    header h1{
+      font-size:clamp(2.3rem,7vw,3.25rem); line-height:1.02; letter-spacing:-.02em;
+      margin:0 0 .5rem; font-weight:700;
+    }
+    .role{font-family:var(--mono);font-size:.95rem;letter-spacing:.02em;color:var(--accent);margin:0 0 1.25rem}
+    .role::before{content:"▹ "}
+    .lede{font-size:1.12rem;color:var(--ink);margin:0 0 1.5rem;max-width:60ch}
+    .meta{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;font-family:var(--mono);font-size:.82rem;color:var(--muted);margin:0;padding:0;list-style:none}
+    .meta a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+    .meta a:hover{color:var(--accent)}
+    .meta svg{width:14px;height:14px;fill:currentColor;flex:none}
+
+    /* Sections */
+    section{margin-top:clamp(2.75rem,7vw,3.75rem)}
+    h2{
+      font-family:var(--mono);font-size:.78rem;font-weight:600;text-transform:uppercase;
+      letter-spacing:.16em;color:var(--muted);margin:0 0 1.4rem;padding-bottom:.6rem;
+      border-bottom:1px solid var(--line);
+    }
+    h2::before{content:"# ";color:var(--accent)}
+
+    .about p{margin:0;max-width:64ch}
+
+    /* Entries */
+    .entry{margin-bottom:1.9rem}
+    .entry:last-child{margin-bottom:0}
+    .entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+    .entry-head h3{font-size:1.05rem;margin:0;font-weight:650}
+    .entry-head .org{color:var(--muted)}
+    .when{font-family:var(--mono);font-size:.78rem;color:var(--muted);white-space:nowrap}
+    ul.pts{margin:.5rem 0 0;padding:0;list-style:none}
+    ul.pts li{position:relative;padding-left:1.1rem;margin:.35rem 0;color:var(--ink)}
+    ul.pts li::before{content:"▹";position:absolute;left:0;color:var(--accent);font-size:.8em;top:.28em}
+    .tags{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin:.5rem 0 0}
+
+    /* Skills */
+    .skills dl{margin:0;display:grid;gap:.85rem}
+    .skills dt{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin-bottom:.15rem}
+    .skills dd{margin:0;color:var(--ink)}
+
+    /* Projects reuse .entry; add link row */
+    .proj-title{display:inline-flex;align-items:center;gap:.4rem}
+    .proj-title svg{width:13px;height:13px;fill:currentColor}
+
+    footer{margin-top:clamp(3rem,8vw,4.5rem);padding-top:1.4rem;border-top:1px solid var(--line);font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--accent)}
+
+    @media (prefers-reduced-motion: no-preference){
+      a,.meta a{transition:color .15s ease}
+    }
+    @media print{
+      :root{--bg:#fff;--ink:#000;--muted:#333;--accent:#000;--line:#bbb}
+      body{font-size:11pt}
+      .skip{display:none}
+      a{text-decoration:none}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+
+    <header>
+      <h1>Vijay Ramarathinam</h1>
+      <p class="role">Data Engineer</p>
+      <p class="lede">I build data pipelines, ETL/transformation workflows, and API integrations that keep data reliable, well-structured, and ready for analytics and ML.</p>
+      <ul class="meta">
+        <li><a href="mailto:vijay.srinivasan1998@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>Email</a></li>
+        <li><a href="https://www.linkedin.com/in/sovinirs/" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3 0-2.95-1.8-2.95s-2.08 1.4-2.08 2.85V21H9z"/></svg>LinkedIn</a></li>
+        <li><a href="https://github.com/sovinirs/" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Dallas, TX</li>
+      </ul>
+    </header>
+
+    <main id="main">
+
+      <section class="about" aria-labelledby="about-h">
+        <h2 id="about-h">About</h2>
+        <p>Data Engineer with 5+ years across enterprise (EY) and product engineering (Zoho), building reliable ingestion, ETL/transformation, and cross-system integrations. Strong in Python, SQL, and production databases, with a track record of data-quality-focused workflows. AWS Certified Data Engineer – Associate.</p>
+      </section>
+
+      <section aria-labelledby="exp-h">
+        <h2 id="exp-h">Experience</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Data &amp; Technology Analyst <span class="org">· Ernst &amp; Young</span></h3>
+            <span class="when">Jul 2025 — Present</span>
+          </div>
+          <ul class="pts">
+            <li>Build Python and Alteryx pipelines to ingest, validate, and reconcile financial datasets supporting $5B+ in R&amp;D tax-credit calculations across 50+ client engagements.</li>
+            <li>Implement data-quality controls — validation, reconciliation, and anomaly detection — for accurate, compliant production data.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Developer, Automation Tools <span class="org">· Zoho Corporation</span></h3>
+            <span class="when">Jun 2021 — Aug 2023</span>
+          </div>
+          <ul class="pts">
+            <li>Built an automated daily pipeline that cleaned and refreshed historical chat data to continuously retrain an ML routing model.</li>
+            <li>Designed a two-stage ML-driven ticket-routing system integrating six internal systems via REST APIs and CRON syncs, automating ~65% of 500+ daily support tickets.</li>
+            <li>Built a Python log-processing pipeline turning 200+ unstructured log files into labeled training data for an ML issue-classification model.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Technical Support Engineer <span class="org">· Zoho Corporation</span></h3>
+            <span class="when">Sep 2020 — Oct 2021</span>
+          </div>
+          <ul class="pts">
+            <li>Wrote and optimized advanced SQL on PostgreSQL and MS SQL Server — tuning multi-table joins, slow queries, and indexes on 100K+ row production tables across 30–40 enterprise environments.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Full-Stack Developer Intern <span class="org">· Espresso Labs</span></h3>
+            <span class="when">Apr 2020 — Sep 2020</span>
+          </div>
+          <ul class="pts">
+            <li>Built full-stack products (React, Node.js, Firebase) including HelloSuite and a browser extension, owning end-to-end design and deployment.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="proj-h">
+        <h2 id="proj-h">Projects</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3><a class="proj-title" href="https://split-settle-seven.vercel.app/">Split Settle <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14zM5 5h5v2H5v12h12v-5h2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></a></h3>
+            <span class="when">2026</span>
+          </div>
+          <ul class="pts">
+            <li>Payment-orchestration system integrating Stripe and Splitwise with a webhook-driven state machine, idempotent event handling, and automated failure recovery.</li>
+            <li>Reconciliation logic matching owed balances against settled amounts for financial data consistency.</li>
+          </ul>
+          <p class="tags">Next.js · TypeScript · Supabase · Stripe API</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3><a class="proj-title" href="https://dsource-client.vercel.app/">DSource.AI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14zM5 5h5v2H5v12h12v-5h2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></a></h3>
+            <span class="when">2025</span>
+          </div>
+          <ul class="pts">
+            <li>Image-processing pipeline that validates uploads, extracts features via a vision model, and maps them to a predefined category schema for product matching.</li>
+            <li>Converts unstructured image data into structured, searchable records via a purpose-built data model.</li>
+          </ul>
+          <p class="tags">Next.js · TypeScript · Supabase · Vision Model</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3><a class="proj-title" href="https://github.com/sovinirs/Desihood">DesiHood <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14zM5 5h5v2H5v12h12v-5h2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></a></h3>
+            <span class="when">2025</span>
+          </div>
+          <ul class="pts">
+            <li>Housing and roommate-discovery platform with amenity-based search, advanced filtering, and LinkedIn-based verification.</li>
+            <li>Designed data models and search mechanisms for efficient querying and matching.</li>
+          </ul>
+          <p class="tags">Next.js · Supabase · Tailwind CSS</p>
+        </div>
+      </section>
+
+      <section class="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">Skills</h2>
+        <dl>
+          <div><dt>Languages</dt><dd>Python, SQL, JavaScript, TypeScript, Java</dd></div>
+          <div><dt>Data Engineering</dt><dd>ETL/ELT, Data Pipelines, Data Transformation, Advanced SQL &amp; Query Optimization, Data Validation &amp; Reconciliation, Data Modeling, Batch Processing, Workflow Scheduling</dd></div>
+          <div><dt>APIs &amp; Integration</dt><dd>REST APIs, Third-Party API Integration, Webhooks, OAuth, Node.js, Express.js</dd></div>
+          <div><dt>Cloud &amp; Databases</dt><dd>AWS (S3, Lambda, EC2; Glue, Athena, Redshift via certification), PostgreSQL, MS SQL Server, Supabase, MongoDB</dd></div>
+          <div><dt>Tools &amp; Practices</dt><dd>Git, Docker, CI/CD, Agile/Scrum, System Design, Performance Optimization</dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="edu-h">
+        <h2 id="edu-h">Education &amp; Certifications</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>M.S. in Computer Science <span class="org">· Arizona State University</span></h3>
+            <span class="when">2023 — 2025</span>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>B.Tech in Information Technology <span class="org">· Anna University</span></h3>
+            <span class="when">2016 — 2020</span>
+          </div>
+        </div>
+        <ul class="pts" style="margin-top:1rem">
+          <li>AWS Certified Data Engineer – Associate (DEA-C01)</li>
+          <li>Alteryx Designer Core Certification</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Dallas, TX · <a href="mailto:vijay.srinivasan1998@gmail.com">vijay.srinivasan1998@gmail.com</a> · <a href="https://www.linkedin.com/in/sovinirs/">LinkedIn</a> · <a href="https://github.com/sovinirs/">GitHub</a></p>
+    </footer>
+
+  </div>
+</body>
+</html>
